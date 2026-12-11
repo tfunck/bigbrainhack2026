@@ -171,6 +171,24 @@ a { color: inherit; }
   .hero__figure figcaption { text-align: left; }
 }
 
+/* ---------- winner ------------------------------------------------------- */
+.winner {
+  max-width: var(--max); margin: 0 auto;
+  padding: 0 var(--pad) clamp(3rem, 6vw, 5rem);
+  display: grid; grid-template-columns: 1.2fr 1fr; gap: clamp(2rem, 4vw, 3.5rem);
+  align-items: center;
+}
+.winner__figure {
+  margin: 0; border: 1px solid var(--hair); background: var(--slide-2); padding: 0.5rem;
+  box-shadow: 0 0 0 4px rgba(169,118,31,0.25);
+}
+.winner__figure img { display: block; width: 100%; height: auto; }
+.winner .eyebrow { color: var(--gold); }
+.winner__title { font-size: clamp(1.75rem, 3.4vw, 2.7rem); margin-bottom: 1.25rem; }
+.winner__lede { font-size: 1.05rem; color: var(--ink-soft); margin-bottom: 1.5rem; }
+.winner__lede strong { color: var(--ink); }
+@media (max-width: 900px) { .winner { grid-template-columns: 1fr; } }
+
 /* ---------- sponsor band ------------------------------------------------- */
 .band {
   background: var(--ink); color: var(--slide-2);
@@ -214,6 +232,12 @@ a { color: inherit; }
 .prize__num span { font-size: 2rem; color: var(--gold); vertical-align: super; margin-left: 0.15rem; }
 .prize__text { margin: 0; color: #D6D9D2; font-size: 0.95rem; }
 .prize__text strong { color: #fff; }
+.prize__winner {
+  margin: 1.25rem 0 0; padding-top: 1rem; border-top: 1px solid rgba(255,255,255,0.18);
+}
+.prize__winner span { display: block; color: var(--gold); text-transform: uppercase; letter-spacing: 0.16em; }
+.prize__winner a { color: #fff; font-weight: 600; text-decoration: none; border-bottom: 1px solid var(--gold); }
+.prize__winner a:hover { color: var(--gold); }
 
 @media (max-width: 980px) {
   .band__grid { grid-template-columns: 1fr; }
